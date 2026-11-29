@@ -4,10 +4,10 @@
 Passionné par le développement web et la programmation.
 
 ## 🛠️ Compétences
-- **Front-end :** HTML, CSS, Bootstrap, JavaScript
-- **Back-end :** PHP
-- **Bases de données :** SQL
-- **Autres :** Algorithmique
+- **Front-end : HTML, CSS, Bootstrap, JavaScript , Reactjs
+- **Back-end : PHP , Laravel 
+- **Bases de données : SQL
+- Autres : Algorithmique 
 
 ## 📂 Projets
 - [Nom du projet 1](lien) : description courte
