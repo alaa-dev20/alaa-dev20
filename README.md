@@ -81,9 +81,9 @@ goal: Build innovative digital solutions
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=alaa-dev20&show_icons=true&theme=tokyonight&hide_border=true&bg_color=020617&title_color=38BDF8&icon_color=38BDF8&text_color=FFFFFF" />
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=alaa-dev20&show_icons=true&theme=tokyonight&hide_border=true&bg_color=020617&title_color=38BDF8&icon_color=38BDF8&text_color=FFFFFF" width="48%" />
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alaa-dev20&layout=compact&theme=tokyonight&hide_border=true&bg_color=020617&title_color=38BDF8&text_color=FFFFFF" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alaa-dev20&layout=compact&theme=tokyonight&hide_border=true&bg_color=020617&title_color=38BDF8&text_color=FFFFFF" width="48%" />
 
 </div>
 
@@ -93,7 +93,7 @@ goal: Build innovative digital solutions
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=alaa-dev20&theme=tokyonight&hide_border=true&background=020617&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" />
+<img src="https://streak-stats.demolab.com?user=alaa-dev20&theme=tokyonight&hide_border=true&background=020617&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8"  width="80%" />
 
 </div>
 
