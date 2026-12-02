@@ -58,7 +58,7 @@ goal: Build innovative digital solutions
 ### 📊 Data & Tools
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=python,numpy,pandas,git,github,vscode" />
+<img src="https://skillicons.dev/icons?i=python,git,github,vscode" />
 <img src="https://cdn.simpleicons.org/numpy/013243" height="48" alt="NumPy" />
 <img src="https://cdn.simpleicons.org/pandas/150458" height="48" alt="Pandas" />
 </p>
