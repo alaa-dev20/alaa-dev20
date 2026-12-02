@@ -81,9 +81,7 @@ goal: Build innovative digital solutions
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=alaa-dev20&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alaa-dev20&layout=compact&theme=tokyonight&hide_border=true" />
+<img src="./github-metrics.svg" width="100%" alt="GitHub Metrics" />
 
 </div>
 
