@@ -100,10 +100,9 @@ goal: Build innovative digital solutions
 
 <div align="center">
 
-<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" />
+<img src="https://raw.githubusercontent.com/alaa-dev20/alaa-dev20/output-3d/profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D Contribution Graph" />
 
 </div>
-
 ---
 
 <!-- ================= SNAKE ANIMATION ================= -->
