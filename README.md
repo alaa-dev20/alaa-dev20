@@ -58,7 +58,9 @@ goal: Build innovative digital solutions
 ### 📊 Data & Tools
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=python,numpy,pandas,git,github,vscode" />
+<img src="https://skillicons.dev/icons?i=python,git,github,vscode" />
+<img src="https://cdn.simpleicons.org/numpy/013243" height="48" alt="NumPy" />
+<img src="https://cdn.simpleicons.org/pandas/150458" height="48" alt="Pandas" />
 </p>
 
 ---
@@ -81,22 +83,17 @@ goal: Build innovative digital solutions
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=alaa-dev20&show_icons=true&theme=tokyonight&hide_border=true&bg_color=020617&title_color=38BDF8&icon_color=38BDF8&text_color=FFFFFF" width="48%" />
-
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alaa-dev20&layout=compact&theme=tokyonight&hide_border=true&bg_color=020617&title_color=38BDF8&text_color=FFFFFF" width="48%" />
+<img src="./github-metrics.svg" width="100%" alt="GitHub Metrics" />
 
 </div>
-
----
 
 ## 🔥 Contribution Streak
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=alaa-dev20&theme=tokyonight&hide_border=true&background=020617&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8"  width="80%" />
+<img width="80%" src="https://streak-stats.demolab.com/?user=alaa-dev20&theme=tokyonight&hide_border=true" />
 
 </div>
-
 ---
 
 <!-- ================= 3D CONTRIBUTIONS ================= -->
@@ -105,10 +102,9 @@ goal: Build innovative digital solutions
 
 <div align="center">
 
-<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" />
+<img src="https://raw.githubusercontent.com/alaa-dev20/alaa-dev20/output-3d/profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D Contribution Graph" />
 
 </div>
-
 ---
 
 <!-- ================= SNAKE ANIMATION ================= -->
