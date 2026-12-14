@@ -91,7 +91,7 @@ goal: Build innovative digital solutions
 
 <div align="center">
 
-<img width="80%" src="https://streak-stats.demolab.com/?user=alaa-dev20&theme=tokyonight&hide_border=true" />
+<img width="80%" src="https://streak-stats.demolab.com/?user=alaa-dev20&theme=tokyonight&hide_border=true&timezone=Africa%2FCasablanca" alt="GitHub Contribution Streak" />
 
 </div>
 ---
