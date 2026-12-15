@@ -1,60 +1,64 @@
-<div align="center"><img src="./profile-banner.svg" width="100%" alt="Alaa El Faresse — Full-Stack Developer" />
-<a href="https://github.com/alaa-dev20"><img src="https://img.shields.io/badge/GitHub-alaa--dev20-111827?style=flat-square&logo=github" alt="GitHub" /></a>
-<a href="https://www.linkedin.com/in/alaa-el-faresse-99176237b/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin" alt="LinkedIn" /></a>
-<img src="https://img.shields.io/badge/Location-Casablanca%2C%20Morocco-166534?style=flat-square&logo=googlemaps&logoColor=white" alt="Casablanca, Morocco" />
-</div>01 / About
-I'm Alaa El Faresse, a Digital Development student at ISTA Roches Noires (OFPPT), Casablanca. I build web applications, learn by shipping projects, and enjoy turning ideas into practical digital products.
-- Focus: Full-Stack Web Development
-- Currently working with: React, Laravel, PHP, MySQL
-- Exploring: Data Analysis with Python
-- Open to: Collaboration, open-source contributions, and internship opportunities
-02 / Stack
-<div align="center">FRONTEND
-<img src="https://skillicons.dev/icons?i=html,css,js,react,redux,bootstrap,materialui" alt="HTML, CSS, JavaScript, React, Redux, Bootstrap, Material UI" />
-BACKEND & DATA
-<img src="https://skillicons.dev/icons?i=php,laravel,mysql,sqlite,python" alt="PHP, Laravel, MySQL, SQLite, Python" />
-TOOLS
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma" alt="Git, GitHub, VS Code, Figma" /></div>03 / Selected Work
-<table>
-<tr>
-<td width="50%" valign="top">🌦️ Weather
-A weather app exploring API integration and a responsive React interface.
+<div align="center"><img src="./profile-banner.svg" width="100%" alt="Alaa El Faresse — Full-Stack Developer" /><p>
+  <a href="https://github.com/alaa-dev20"><img src="https://img.shields.io/badge/GitHub-alaa--dev20-111827?style=for-the-badge&logo=github" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/alaa-el-faresse-99176237b/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" /></a>
+  <img src="https://img.shields.io/badge/Casablanca-Morocco-166534?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Casablanca, Morocco" />
+</p></div>👋 About Me
+I'm Alaa El Faresse, a Digital Development student at ISTA Roches Noires (OFPPT), Casablanca.
 
-Built with: React · JavaScript · API
+I enjoy building web applications, learning modern technologies, and improving my skills through practical projects.
+- 💻 Focus: Full-Stack Web Development
+- 🌱 Currently learning: React, Laravel, Redux Toolkit, and SQL
+- 📊 Exploring: Data Analysis with Python
+- 🤝 Interested in: Collaboration, open source, and internship opportunities
+🧰 Tech Stack
+Frontend
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,redux,bootstrap,materialui" height="48" alt="HTML CSS JavaScript React Redux Bootstrap Material UI" />
+</p>
+Backend & Databases
+<p>
+  <img src="https://skillicons.dev/icons?i=php,laravel,mysql,sqlite" height="48" alt="PHP Laravel MySQL SQLite" />
+</p>
+Tools
+<p>
+  <img src="https://skillicons.dev/icons?i=python,git,github,vscode,figma" height="48" alt="Python Git GitHub VS Code Figma" />
+</p>🚀 Featured Projects
+🌦️ Weather App
+A weather application exploring API integration and a responsive React interface.
 
-Explore repository →
-</td>
-<td width="50%" valign="top">✅ Todo List
-A focused JavaScript project for practising DOM interaction and task management.
+Tech: React · JavaScript · API
 
-Built with: JavaScript · HTML · CSS
+View repository →
+✅ Todo List
+A JavaScript task manager built to practise DOM interaction and core frontend concepts.
 
-Explore repository →
-</td>
-</tr>
-</table>04 / GitHub Activity
-<div align="center"><img width="49%" src="https://github-readme-stats.vercel.app/api?username=alaa-dev20&show_icons=true&hide_border=true&theme=transparent&title_color=84CC16&icon_color=2DD4BF&text_color=CBD5E1&bg_color=00000000" alt="GitHub statistics" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alaa-dev20&layout=compact&hide_border=true&theme=transparent&title_color=84CC16&text_color=CBD5E1&bg_color=00000000" alt="Most used languages" />
-<img width="70%" src="https://streak-stats.demolab.com?user=alaa-dev20&hide_border=true&background=00000000&ring=84CC16&fire=2DD4BF&currStreakLabel=84CC16&sideLabels=CBD5E1&dates=94A3B8" alt="Contribution streak" /></div><details>
-<summary><b>Contribution snake</b></summary>
-<br/>
-<div align="center">
-<img src="https://raw.githubusercontent.com/alaa-dev20/alaa-dev20/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution snake animation" />
-</div>
-</details><details>
-<summary><b>3D contribution graph</b></summary>
-<br/>
+Tech: JavaScript · HTML · CSS
+
+View repository →
+💰 FinanceTracker
+A personal finance manager in development, featuring transaction and budget management.
+
+Tech: React · Context API · LocalStorage
+📊 GitHub Statistics
+<div align="center"><img src="https://github-readme-stats.vercel.app/api?username=alaa-dev20&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="170" alt="GitHub statistics" /><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=alaa-dev20&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" height="170" alt="Most used languages" />
+<img src="https://streak-stats.demolab.com?user=alaa-dev20&theme=tokyonight&hide_border=true" width="70%" alt="GitHub contribution streak" /></div>🐍 Contribution Activity
+<div align="center"><img src="https://raw.githubusercontent.com/alaa-dev20/alaa-dev20/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake animation" /></div><details>
+<summary><b>🌌 3D Contribution Graph</b></summary>
 <div align="center">
 <img src="https://raw.githubusercontent.com/alaa-dev20/alaa-dev20/output-3d/profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution graph" />
 </div>
 </details><details>
-<summary><b>Detailed metrics</b></summary>
-<br/>
+<summary><b>📈 Detailed GitHub Metrics</b></summary>
 <div align="center">
-<img src="./github-metrics.svg" width="100%" alt="GitHub metrics" />
+<img src="./github-metrics.svg" width="100%" alt="Detailed GitHub metrics" />
 </div>
-</details>05 / Find Me
-<div align="center">Building. Learning. Improving — one commit at a time.
+</details>🤝 Let's Connect
+I'm always happy to connect with developers, exchange ideas, and collaborate on interesting projects.
+<div align="center">
+<a href="https://www.linkedin.com/in/alaa-el-faresse-99176237b/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" /></a>
+<a href="https://github.com/alaa-dev20"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" alt="GitHub" /></a>
 
-GitHub · LinkedIn
+
+
+<sub>Thanks for visiting my profile! ⭐</sub>
 </div>
