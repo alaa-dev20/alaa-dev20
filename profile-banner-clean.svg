@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+<title id="title">Alaa El Faresse — Full Stack Developer</title>
+<desc id="desc">Dark premium developer banner with electric green accents and terminal-inspired details.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#070B12"/><stop offset=".58" stop-color="#101B24"/><stop offset="1" stop-color="#07110F"/>
+  </linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#84CC16"/><stop offset="1" stop-color="#2DD4BF"/>
+  </linearGradient>
+  <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
+    <path d="M34 0H0V34" fill="none" stroke="#9CA3AF" stroke-opacity=".08"/>
+  </pattern>
+  <filter id="glow"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1200" height="360" rx="26" fill="url(#bg)"/>
+<rect width="1200" height="360" rx="26" fill="url(#grid)"/>
+<circle cx="1080" cy="70" r="190" fill="#22C55E" opacity=".07"/>
+<circle cx="1040" cy="310" r="150" fill="#14B8A6" opacity=".06"/>
+<path d="M0 294 C230 250 380 350 620 292 S1000 245 1200 290" fill="none" stroke="url(#accent)" stroke-opacity=".25" stroke-width="2"/>
+<rect x="68" y="58" width="1064" height="244" rx="20" fill="#05090F" fill-opacity=".58" stroke="#64748B" stroke-opacity=".28"/>
+<g transform="translate(100 91)">
+  <circle cx="8" cy="8" r="5" fill="#FB7185"/>
+  <circle cx="28" cy="8" r="5" fill="#FBBF24"/>
+  <circle cx="48" cy="8" r="5" fill="#4ADE80"/>
+</g>
+<text x="104" y="178" fill="#F8FAFC" font-family="Arial, Helvetica, sans-serif" font-size="51" font-weight="800" letter-spacing="1">ALAA EL FARESSE</text>
+<rect x="105" y="202" width="74" height="4" rx="2" fill="url(#accent)" filter="url(#glow)"/>
+<text x="105" y="244" fill="#D1D5DB" font-family="Arial, Helvetica, sans-serif" font-size="21" letter-spacing="2">FULL-STACK DEVELOPER</text>
+<text x="105" y="274" fill="#94A3B8" font-family="monospace" font-size="15">React / Laravel / PHP / MySQL / Python</text>
+<g transform="translate(970 170)" opacity=".92">
+  <path d="M0 0 L48 38 L0 76" fill="none" stroke="#84CC16" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M62 82 H142" stroke="#2DD4BF" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="150" cy="82" r="5" fill="#2DD4BF"/>
+</g>
+</svg>
