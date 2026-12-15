@@ -19,26 +19,38 @@ Backend & Databases
 <p>
   <img src="https://skillicons.dev/icons?i=php,laravel,mysql,sqlite" height="48" alt="PHP Laravel MySQL SQLite" />
 </p>
-Tools
-<p>
-  <img src="https://skillicons.dev/icons?i=python,git,github,vscode,figma" height="48" alt="Python Git GitHub VS Code Figma" />
-</p>🚀 Featured Projects
-🌦️ Weather App
-A weather application exploring API integration and a responsive React interface.
+🚀 Featured Projects
+<div align="center"><table>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/alaa-dev20/weather">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=alaa-dev20&repo=weather&theme=github_dark&hide_border=true&title_color=84CC16&icon_color=2DD4BF" width="100%" alt="Weather App repository card" />
+</a>🌦️ Weather App
+A weather application that displays weather information using an API, with a clean and responsive React interface.
 
-Tech: React · JavaScript · API
+Stack
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react" />
+<img src="https://img.shields.io/badge/JavaScript-20232A?style=flat-square&logo=javascript" />
+<img src="https://img.shields.io/badge/API-20232A?style=flat-square&logo=postman" />
+View source code →
+</td>
+<td width="50%" valign="top"><a href="https://github.com/alaa-dev20/todo-list-js">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=alaa-dev20&repo=todo-list-js&theme=github_dark&hide_border=true&title_color=84CC16&icon_color=2DD4BF" width="100%" alt="Todo List repository card" />
+</a>✅ Todo List
+A task management application built to practise JavaScript fundamentals, DOM manipulation, and interactive UI behaviour.
 
-View repository →
-✅ Todo List
-A JavaScript task manager built to practise DOM interaction and core frontend concepts.
+Stack
+<img src="https://img.shields.io/badge/JavaScript-20232A?style=flat-square&logo=javascript" />
+<img src="https://img.shields.io/badge/HTML5-20232A?style=flat-square&logo=html5" />
+<img src="https://img.shields.io/badge/CSS3-20232A?style=flat-square&logo=css3" />
+View source code →
+</td>
+</tr>
+</table></div>🧩 More work
+Project	Description	Technologies
+FinanceTracker	Personal finance manager with transactions, budgets, filtering, and reports.	React · Context API · LocalStorage
+Restaurant Ordering App	Restaurant ordering interface with cart/order state management.	React · Redux Toolkit
+More projects and improvements are coming soon.
 
-Tech: JavaScript · HTML · CSS
-
-View repository →
-💰 FinanceTracker
-A personal finance manager in development, featuring transaction and budget management.
-
-Tech: React · Context API · LocalStorage
 📊 GitHub Statistics
 <div align="center"><img src="https://github-readme-stats.vercel.app/api?username=alaa-dev20&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="170" alt="GitHub statistics" /><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=alaa-dev20&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" height="170" alt="Most used languages" />
 <img src="https://streak-stats.demolab.com?user=alaa-dev20&theme=tokyonight&hide_border=true" width="70%" alt="GitHub contribution streak" /></div>🐍 Contribution Activity
