@@ -1,4 +1,4 @@
-<div align="center"><img src="./profile-banner.svg" width="100%" alt="Alaa El Faresse — Full-Stack Developer" /><p>
+<div align="center"><img src="./profile-banner-clean.svg" width="100%" alt="Alaa El Faresse — Full-Stack Developer" /><p>
   <a href="https://github.com/alaa-dev20"><img src="https://img.shields.io/badge/GitHub-alaa--dev20-111827?style=for-the-badge&logo=github" alt="GitHub" /></a>
   <a href="https://www.linkedin.com/in/alaa-el-faresse-99176237b/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" /></a>
   <img src="https://img.shields.io/badge/Casablanca-Morocco-166534?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Casablanca, Morocco" />
