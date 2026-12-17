@@ -5,6 +5,11 @@
       <img src="./profile-motion.gif" width="900" alt="Alaa El Faresse · Full Stack Developer · alaaelfaresse.tech" />
     </picture>
   </a>
+  <br />
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./intro-static.png" />
+    <img src="./intro-typing.gif" width="780" alt="Hi, I'm Alaa El Faresse. I build full-stack web apps." />
+  </picture>
   <p>
     <a href="https://www.alaaelfaresse.tech/"><img src="https://img.shields.io/badge/Portfolio-196CF0?style=for-the-badge" alt="Portfolio" /></a>
     <a href="https://www.alaaelfaresse.tech/CV.pdf"><img src="https://img.shields.io/badge/Download_CV-064CB5?style=for-the-badge" alt="Download CV" /></a>
@@ -55,13 +60,63 @@ I'm looking for a **one-month final-year internship starting in January 2027**. 
 
 ## Tech stack
 
-| Area | Tools and technologies |
-| --- | --- |
-| **Frontend** | React, JavaScript, HTML, CSS, Redux Toolkit, Bootstrap, Material UI |
-| **Backend and databases** | PHP, Laravel, REST APIs, MySQL, SQLite |
-| **Data analysis** | Python, Pandas, NumPy, Matplotlib |
-| **Development tools** | Git, GitHub, VS Code, Figma, XAMPP |
-| **AI tools** | Claude, Codex, GitHub Copilot |
+### Frontend
+
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="32" height="32" alt="React" title="React" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="32" height="32" alt="JavaScript" title="JavaScript" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="32" height="32" alt="HTML5" title="HTML5" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="32" height="32" alt="CSS3" title="CSS3" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redux/redux-original.svg" width="32" height="32" alt="Redux Toolkit" title="Redux Toolkit" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" width="32" height="32" alt="Bootstrap" title="Bootstrap" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/materialui/materialui-original.svg" width="32" height="32" alt="Material UI" title="Material UI" />
+</p>
+
+React · JavaScript · HTML5 · CSS3 · Redux Toolkit · Bootstrap · Material UI
+
+### Backend & databases
+
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" width="32" height="32" alt="PHP" title="PHP" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg" width="32" height="32" alt="Laravel" title="Laravel" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="32" height="32" alt="MySQL" title="MySQL" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg" width="32" height="32" alt="SQLite" title="SQLite" />
+</p>
+
+PHP · Laravel · MySQL · SQLite · REST APIs · SQL
+
+### Data analysis
+
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="32" height="32" alt="Python" title="Python" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" width="32" height="32" alt="Pandas" title="Pandas" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="32" height="32" alt="NumPy" title="NumPy" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matplotlib/matplotlib-original.svg" width="32" height="32" alt="Matplotlib" title="Matplotlib" />
+</p>
+
+Python · Pandas · NumPy · Matplotlib
+
+### Development tools
+
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="32" height="32" alt="Git" title="Git" />
+  <img src="https://cdn.simpleicons.org/github/64748B" width="32" height="32" alt="GitHub" title="GitHub" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" width="32" height="32" alt="VS Code" title="VS Code" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" width="32" height="32" alt="Figma" title="Figma" />
+  <img src="https://cdn.simpleicons.org/xampp/FB7A24" width="32" height="32" alt="XAMPP" title="XAMPP" />
+</p>
+
+Git · GitHub · VS Code · Figma · XAMPP
+
+### AI tools
+
+<p>
+  <img src="https://www.alaaelfaresse.tech/claude-color.svg" width="32" height="32" alt="Claude" title="Claude" />
+  <img src="https://www.alaaelfaresse.tech/codex-color.svg" width="32" height="32" alt="Codex" title="Codex" />
+  <img src="https://www.alaaelfaresse.tech/github-copilot.svg" width="32" height="32" alt="GitHub Copilot" title="GitHub Copilot" />
+</p>
+
+Claude · Codex · GitHub Copilot
 
 [View my certificates](https://www.alaaelfaresse.tech/#certificates)
 
