@@ -136,9 +136,4 @@ Claude · Codex · GitHub Copilot
 
 ![GitHub contribution animation](https://raw.githubusercontent.com/alaa-dev20/alaa-dev20/output/github-contribution-grid-snake-dark.svg)
 
-<details>
-<summary>More GitHub activity</summary>
 
-[View the 3D contribution graph](https://raw.githubusercontent.com/alaa-dev20/alaa-dev20/output-3d/profile-3d-contrib/profile-night-rainbow.svg) · [View detailed metrics](./github-metrics.svg)
-
-</details>
