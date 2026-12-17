@@ -31,13 +31,13 @@ I'm looking for a **one-month final-year internship starting in January 2027**. 
       <a href="https://www.alaaelfaresse.tech/#project-finance-tracker"><img src="https://www.alaaelfaresse.tech/finance-preview.jpg" width="100%" alt="Finance Tracker screenshot" /></a><br />
       <strong>Finance Tracker</strong><br />
       <sub>React · Redux Toolkit · Recharts<br />Personal finance dashboard · In progress</sub><br />
-      <a href="https://www.alaaelfaresse.tech/#project-finance-tracker">Project details</a> · <a href="https://github.com/alaa-dev20/finance_project">Source code</a>
+      <a href="https://www.alaaelfaresse.tech/#project-finance-tracker"><img src="https://img.shields.io/badge/View_project-1765D5?style=flat-square" height="22" alt="View project" /></a> <a href="https://github.com/alaa-dev20/finance_project"><img src="https://img.shields.io/badge/Source_code-344A68?style=flat-square&amp;logo=github&amp;logoColor=white" height="22" alt="Source code" /></a>
     </td>
     <td width="50%" valign="top">
       <a href="https://www.alaaelfaresse.tech/#project-weather-app"><img src="https://www.alaaelfaresse.tech/weather-app-preview.jpg" width="100%" alt="Weather App screenshot" /></a><br />
       <strong>Weather App</strong><br />
       <sub>React · Material UI · Open-Meteo</sub><br />
-      <a href="https://www.alaaelfaresse.tech/#project-weather-app">Project details</a> · <a href="https://github.com/alaa-dev20/weather">Source code</a>
+      <a href="https://www.alaaelfaresse.tech/#project-weather-app"><img src="https://img.shields.io/badge/View_project-1765D5?style=flat-square" height="22" alt="View project" /></a> <a href="https://github.com/alaa-dev20/weather"><img src="https://img.shields.io/badge/Source_code-344A68?style=flat-square&amp;logo=github&amp;logoColor=white" height="22" alt="Source code" /></a>
     </td>
   </tr>
   <tr>
@@ -45,20 +45,30 @@ I'm looking for a **one-month final-year internship starting in January 2027**. 
       <a href="https://www.alaaelfaresse.tech/#project-skyhotel"><img src="https://www.alaaelfaresse.tech/skyhotel-preview.jpg" width="100%" alt="SkyHotel screenshot" /></a><br />
       <strong>SkyHotel</strong><br />
       <sub>PHP · JavaScript · MySQL</sub><br />
-      <a href="https://www.alaaelfaresse.tech/#project-skyhotel">Project details</a>
+      <a href="https://www.alaaelfaresse.tech/#project-skyhotel"><img src="https://img.shields.io/badge/View_project-1765D5?style=flat-square" height="22" alt="View project" /></a> <a href="https://skyhotel.infinityfree.me/gestion_hotel/index.php?i=1"><img src="https://img.shields.io/badge/Live_demo-0878A6?style=flat-square" height="22" alt="Live demo" /></a>
     </td>
     <td width="50%" valign="top">
       <a href="https://www.alaaelfaresse.tech/#project-nutrisport"><img src="https://www.alaaelfaresse.tech/nutrisport-preview.jpg" width="100%" alt="NutriSport screenshot" /></a><br />
       <strong>NutriSport</strong><br />
       <sub>JavaScript · Bootstrap · E-commerce</sub><br />
-      <a href="https://www.alaaelfaresse.tech/#project-nutrisport">Project details</a> · <a href="https://github.com/alaa-dev20/projet-com">Source code</a>
+      <a href="https://www.alaaelfaresse.tech/#project-nutrisport"><img src="https://img.shields.io/badge/View_project-1765D5?style=flat-square" height="22" alt="View project" /></a> <a href="https://github.com/alaa-dev20/projet-com"><img src="https://img.shields.io/badge/Source_code-344A68?style=flat-square&amp;logo=github&amp;logoColor=white" height="22" alt="Source code" /></a>
     </td>
   </tr>
 </table>
 
-[Todo List](https://github.com/alaa-dev20/todo-list-js) · [All projects](https://www.alaaelfaresse.tech/#projects)
+**Todo List** · <a href="https://www.alaaelfaresse.tech/#project-todo-list"><img src="https://img.shields.io/badge/View_project-1765D5?style=flat-square" height="22" alt="View project" /></a> <a href="https://github.com/alaa-dev20/todo-list-js"><img src="https://img.shields.io/badge/Source_code-344A68?style=flat-square&amp;logo=github&amp;logoColor=white" height="22" alt="Source code" /></a>
+
+[All projects](https://www.alaaelfaresse.tech/#projects)
 
 ## Tech stack
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./tools-static.png" />
+  <img src="./tools-marquee.gif" width="900" alt="Scrolling carousel of my development tools and technology logos" />
+</picture>
+
+<details>
+<summary>All tools and technologies</summary>
 
 ### Frontend
 
@@ -117,6 +127,8 @@ Git · GitHub · VS Code · Figma · XAMPP
 </p>
 
 Claude · Codex · GitHub Copilot
+
+</details>
 
 [View my certificates](https://www.alaaelfaresse.tech/#certificates)
 
