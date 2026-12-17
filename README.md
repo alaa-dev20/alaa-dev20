@@ -1,6 +1,9 @@
 <div align="center">
   <a href="https://www.alaaelfaresse.tech/">
-    <img src="./profile-banner.jpg" width="860" alt="Alaa El Faresse · Full Stack Developer · alaaelfaresse.tech" />
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="./profile-banner.jpg" />
+      <img src="./profile-motion.gif" width="900" alt="Alaa El Faresse · Full Stack Developer · alaaelfaresse.tech" />
+    </picture>
   </a>
   <p>
     <a href="https://www.alaaelfaresse.tech/"><img src="https://img.shields.io/badge/Portfolio-196CF0?style=for-the-badge" alt="Portfolio" /></a>
@@ -17,13 +20,38 @@ I'm looking for a **one-month final-year internship starting in January 2027**. 
 
 ## Selected projects
 
-| Project | What it does | Explore |
-| --- | --- | --- |
-| **Finance Tracker** · In progress | Tracks income, expenses and budgets in a React dashboard built with Redux Toolkit, Material UI and Recharts. | [Screenshot](https://www.alaaelfaresse.tech/#project-finance-tracker) · [Code](https://github.com/alaa-dev20/finance_project) |
-| **SkyHotel** | Manages hotel availability and reservations with PHP, JavaScript and MySQL. | [Screenshot](https://www.alaaelfaresse.tech/#project-skyhotel) |
-| **Weather App** | Shows city forecasts, hourly conditions and saved locations with React and Open-Meteo. | [Screenshot](https://www.alaaelfaresse.tech/#project-weather-app) · [Code](https://github.com/alaa-dev20/weather) |
-| **NutriSport** | Displays a sports nutrition catalogue and an interactive cart using JavaScript and Bootstrap. | [Screenshot](https://www.alaaelfaresse.tech/#project-nutrisport) · [Code](https://github.com/alaa-dev20/projet-com) |
-| **Todo List** | Adds, completes and removes tasks using vanilla JavaScript. | [Screenshot](https://www.alaaelfaresse.tech/#project-todo-list) · [Code](https://github.com/alaa-dev20/todo-list-js) |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://www.alaaelfaresse.tech/#project-finance-tracker"><img src="https://www.alaaelfaresse.tech/finance-preview.jpg" width="100%" alt="Finance Tracker screenshot" /></a><br />
+      <strong>Finance Tracker</strong><br />
+      <sub>React · Redux Toolkit · Recharts<br />Personal finance dashboard · In progress</sub><br />
+      <a href="https://www.alaaelfaresse.tech/#project-finance-tracker">Project details</a> · <a href="https://github.com/alaa-dev20/finance_project">Source code</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://www.alaaelfaresse.tech/#project-weather-app"><img src="https://www.alaaelfaresse.tech/weather-app-preview.jpg" width="100%" alt="Weather App screenshot" /></a><br />
+      <strong>Weather App</strong><br />
+      <sub>React · Material UI · Open-Meteo</sub><br />
+      <a href="https://www.alaaelfaresse.tech/#project-weather-app">Project details</a> · <a href="https://github.com/alaa-dev20/weather">Source code</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://www.alaaelfaresse.tech/#project-skyhotel"><img src="https://www.alaaelfaresse.tech/skyhotel-preview.jpg" width="100%" alt="SkyHotel screenshot" /></a><br />
+      <strong>SkyHotel</strong><br />
+      <sub>PHP · JavaScript · MySQL</sub><br />
+      <a href="https://www.alaaelfaresse.tech/#project-skyhotel">Project details</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://www.alaaelfaresse.tech/#project-nutrisport"><img src="https://www.alaaelfaresse.tech/nutrisport-preview.jpg" width="100%" alt="NutriSport screenshot" /></a><br />
+      <strong>NutriSport</strong><br />
+      <sub>JavaScript · Bootstrap · E-commerce</sub><br />
+      <a href="https://www.alaaelfaresse.tech/#project-nutrisport">Project details</a> · <a href="https://github.com/alaa-dev20/projet-com">Source code</a>
+    </td>
+  </tr>
+</table>
+
+[Todo List](https://github.com/alaa-dev20/todo-list-js) · [All projects](https://www.alaaelfaresse.tech/#projects)
 
 ## Tech stack
 
@@ -37,10 +65,12 @@ I'm looking for a **one-month final-year internship starting in January 2027**. 
 
 [View my certificates](https://www.alaaelfaresse.tech/#certificates)
 
-<details>
-<summary>GitHub contribution activity</summary>
+## Contribution activity
 
 ![GitHub contribution animation](https://raw.githubusercontent.com/alaa-dev20/alaa-dev20/output/github-contribution-grid-snake-dark.svg)
+
+<details>
+<summary>More GitHub activity</summary>
 
 [View the 3D contribution graph](https://raw.githubusercontent.com/alaa-dev20/alaa-dev20/output-3d/profile-3d-contrib/profile-night-rainbow.svg) · [View detailed metrics](./github-metrics.svg)
 
