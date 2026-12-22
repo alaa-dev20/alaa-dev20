@@ -23,6 +23,7 @@ I'm **Alaa El Faresse**, a second-year Digital Development student specializing 
 
 I'm looking for a **one-month final-year internship starting in January 2027**. My Bac+2 graduation is expected in July 2027.
 
+
 ## Selected projects
 
 <table>
