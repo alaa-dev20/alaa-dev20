@@ -32,7 +32,7 @@ I'm looking for a **one-month final-year internship starting on January 25, 2027
       <a href="https://www.alaaelfaresse.tech/#project-finance-tracker"><img src="https://www.alaaelfaresse.tech/finance-preview.jpg" width="100%" alt="Finance Tracker screenshot" /></a><br />
       <strong>Finance Tracker</strong><br />
       <sub>React · Redux Toolkit · Recharts<br />Personal finance dashboard · In progress</sub><br />
-      <a href="https://www.alaaelfaresse.tech/#project-finance-tracker"><img src="https://img.shields.io/badge/View_project-1765D5?style=flat-square" height="22" alt="View project" /></a>
+      <a href="https://www.alaaelfaresse.tech/#project-finance-tracker"><img src="https://img.shields.io/badge/View_project-1765D5?style=flat-square" height="22" alt="View project" /></a> <a href="https://finance-project-eight-rho.vercel.app/"><img src="https://img.shields.io/badge/Live_app-0878A6?style=flat-square" height="22" alt="Live app" /></a>
     </td>
     <td width="50%" valign="top">
       <a href="https://www.alaaelfaresse.tech/#project-weather-app"><img src="https://www.alaaelfaresse.tech/weather-app-preview.jpg" width="100%" alt="Weather App screenshot" /></a><br />
