@@ -21,7 +21,7 @@
 
 I'm **Alaa El Faresse**, a second-year Digital Development student specializing in full-stack web development at **OFPPT · ISTA Roches Noires** in Casablanca, Morocco. I build web applications with React, PHP, Laravel and MySQL, and explore data analysis with Python.
 
-I'm looking for a **one-month final-year internship starting in January 2027**. My Bac+2 graduation is expected in July 2027.
+I'm looking for a **one-month final-year internship starting on January 25, 2027**. My Bac+2 graduation is expected in July 2027.
 
 
 ## Selected projects
@@ -32,7 +32,7 @@ I'm looking for a **one-month final-year internship starting in January 2027**. 
       <a href="https://www.alaaelfaresse.tech/#project-finance-tracker"><img src="https://www.alaaelfaresse.tech/finance-preview.jpg" width="100%" alt="Finance Tracker screenshot" /></a><br />
       <strong>Finance Tracker</strong><br />
       <sub>React · Redux Toolkit · Recharts<br />Personal finance dashboard · In progress</sub><br />
-      <a href="https://www.alaaelfaresse.tech/#project-finance-tracker"><img src="https://img.shields.io/badge/View_project-1765D5?style=flat-square" height="22" alt="View project" /></a> <a href="https://github.com/alaa-dev20/finance_project"><img src="https://img.shields.io/badge/Source_code-344A68?style=flat-square&amp;logo=github&amp;logoColor=white" height="22" alt="Source code" /></a>
+      <a href="https://www.alaaelfaresse.tech/#project-finance-tracker"><img src="https://img.shields.io/badge/View_project-1765D5?style=flat-square" height="22" alt="View project" /></a>
     </td>
     <td width="50%" valign="top">
       <a href="https://www.alaaelfaresse.tech/#project-weather-app"><img src="https://www.alaaelfaresse.tech/weather-app-preview.jpg" width="100%" alt="Weather App screenshot" /></a><br />
