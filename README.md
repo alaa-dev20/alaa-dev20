@@ -72,7 +72,8 @@ I’m a **Digital Development student at OFPPT · ISTA Roches Noires**, speciali
 
 ## Tech stack
 
-**Frontend** · React, JavaScript, Redux Toolkit, Material UI and Bootstrap
+**Frontend** · React, JavaScript, Redux Toolkit, Material UI and Bootstrap<br />
+**Backend & data** · PHP, Laravel, MySQL, SQLite and Python
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./tools-static.png" />
@@ -80,7 +81,7 @@ I’m a **Digital Development student at OFPPT · ISTA Roches Noires**, speciali
 </picture>
 
 <details>
-<summary>All tools and technologies</summary>
+<summary>See the full stack and logos</summary>
 
 ### Frontend
 
