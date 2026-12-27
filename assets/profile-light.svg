@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="266" viewBox="0 0 960 266" role="img" aria-labelledby="title">
+  <title id="title">Alaa El Faresse · Full-stack developer · Casablanca, Morocco</title>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.5" fill="#c7ddfa"/>
+    </pattern>
+  </defs>
+  <rect x="1" y="1" width="958" height="264" rx="26" fill="#f5f9ff" stroke="#c7ddfa" stroke-width="2"/>
+  <rect x="654" y="25" width="270" height="216" rx="20" fill="url(#grid)"/>
+  <path d="M732 136h45q15 0 15-15V76q0-13 13-13h51m-64 73h91m-91 0v54q0 13 13 13h34" fill="none" stroke="#1358b7" stroke-width="3"/>
+  <g fill="#1358b7"><circle cx="856" cy="63" r="6"/><circle cx="883" cy="136" r="6"/><circle cx="839" cy="203" r="6"/></g>
+  <rect x="663" y="102" width="70" height="68" rx="16" fill="#1358b7"/>
+  <text x="698" y="147" text-anchor="middle" font-family="Arial,sans-serif" font-size="29" font-weight="700" fill="#f5f9ff">AF</text>
+  <g font-family="Arial,sans-serif">
+    <text x="51" y="73" fill="#1358b7" font-size="19" letter-spacing="3" font-weight="700">FULL-STACK DEVELOPER</text>
+    <text x="48" y="143" fill="#082551" font-size="57" font-weight="800">Alaa El Faresse</text>
+    <rect x="51" y="169" width="271" height="41" rx="11" fill="#dfedff"/>
+    <text x="67" y="196" fill="#37557d" font-size="22">Casablanca, Morocco</text>
+  </g>
+</svg>

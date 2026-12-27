@@ -1,8 +1,8 @@
 <div align="center">
   <a href="https://www.alaaelfaresse.tech/">
     <picture>
-      <source media="(prefers-reduced-motion: reduce)" srcset="./profile-banner.jpg" />
-      <img src="./profile-motion.gif" width="900" alt="Alaa El Faresse · Full Stack Developer · alaaelfaresse.tech" />
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-dark.svg" />
+      <img src="./assets/profile-light.svg" width="960" alt="Alaa El Faresse · Full-stack developer · Casablanca, Morocco" />
     </picture>
   </a>
   <br />
@@ -136,5 +136,3 @@ Claude · Codex · GitHub Copilot
 ## Contribution activity
 
 ![GitHub contribution animation](https://raw.githubusercontent.com/alaa-dev20/alaa-dev20/output/github-contribution-grid-snake-dark.svg)
-
-
