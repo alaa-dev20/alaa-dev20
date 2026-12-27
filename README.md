@@ -22,16 +22,18 @@ I’m a **Digital Development student at OFPPT · ISTA Roches Noires**, speciali
 
 **Available for a one-month final-year internship from January 25, 2027.**
 
-## Selected projects
+## Featured project
+
+<a href="https://www.alaaelfaresse.tech/projects/finance-tracker.html"><img src="./assets/projects/finance-preview.jpg" width="100%" alt="Finance Tracker dashboard with account balances and spending charts" /></a>
+
+**Finance Tracker** helps you track income and expenses, set budgets and review spending trends. It uses React, Redux Toolkit, Material UI and Recharts.
+
+<a href="https://www.alaaelfaresse.tech/projects/finance-tracker.html"><img src="https://img.shields.io/badge/Project_details-1358B7?style=flat-square" alt="Project details" /></a> <a href="https://finance-project-eight-rho.vercel.app/"><img src="https://img.shields.io/badge/Live_app-086C88?style=flat-square" alt="Live app" /></a>
+
+## More projects
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://www.alaaelfaresse.tech/#project-finance-tracker"><img src="https://www.alaaelfaresse.tech/finance-preview.jpg" width="100%" alt="Finance Tracker screenshot" /></a><br />
-      <strong>Finance Tracker</strong><br />
-      <sub>React · Redux Toolkit · Recharts<br />Personal finance dashboard · In progress</sub><br />
-      <a href="https://www.alaaelfaresse.tech/#project-finance-tracker"><img src="https://img.shields.io/badge/View_project-1765D5?style=flat-square" height="22" alt="View project" /></a> <a href="https://finance-project-eight-rho.vercel.app/"><img src="https://img.shields.io/badge/Live_app-0878A6?style=flat-square" height="22" alt="Live app" /></a>
-    </td>
     <td width="50%" valign="top">
       <a href="https://www.alaaelfaresse.tech/#project-weather-app"><img src="https://www.alaaelfaresse.tech/weather-app-preview.jpg" width="100%" alt="Weather App screenshot" /></a><br />
       <strong>Weather App</strong><br />
