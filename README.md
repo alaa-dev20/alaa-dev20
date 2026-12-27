@@ -145,6 +145,12 @@ Claude · Codex · GitHub Copilot
 
 </details>
 
+## Experience
+
+**Audiovisual Technician Assistant · Flash TV Broadcast** · Freelance since 2024 (approx.). I help set up equipment on site and resolve technical issues during live broadcasts.
+
+[See my portfolio experience](https://www.alaaelfaresse.tech/#experience)
+
 ## Education & certificates
 
 **Bac+2 in Digital Development, full-stack track** · OFPPT · ISTA Roches Noires · Expected July 2027
