@@ -51,10 +51,12 @@ I’m a **Digital Development student at OFPPT · ISTA Roches Noires**, speciali
       <a href="https://www.alaaelfaresse.tech/projects/skyhotel.html"><img src="https://img.shields.io/badge/Project_details-1358B7?style=flat-square" alt="Project details" /></a> <a href="https://skyhotel.infinityfree.me/gestion_hotel/index.php?i=1"><img src="https://img.shields.io/badge/Live_demo-086C88?style=flat-square" alt="Live demo" /></a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://www.alaaelfaresse.tech/#project-nutrisport"><img src="https://www.alaaelfaresse.tech/nutrisport-preview.jpg" width="100%" alt="NutriSport screenshot" /></a><br />
+      <a href="https://www.alaaelfaresse.tech/#project-nutrisport"><img src="./assets/projects/nutrisport-preview.jpg" width="100%" alt="NutriSport home page with a link to browse products" /></a><br />
       <strong>NutriSport</strong><br />
-      <sub>JavaScript · Bootstrap · E-commerce</sub><br />
-      <a href="https://www.alaaelfaresse.tech/#project-nutrisport"><img src="https://img.shields.io/badge/View_project-1765D5?style=flat-square" height="22" alt="View project" /></a> <a href="https://github.com/alaa-dev20/projet-com"><img src="https://img.shields.io/badge/Source_code-344A68?style=flat-square&amp;logo=github&amp;logoColor=white" height="22" alt="Source code" /></a>
+      Sports nutrition storefront with a product catalogue and shopping cart.<br />
+      <sub>JavaScript · Bootstrap</sub><br />
+      <a href="https://www.alaaelfaresse.tech/#project-nutrisport"><img src="https://img.shields.io/badge/Project_details-1358B7?style=flat-square" alt="Project details" /></a> <a href="https://silver-rabanadas-32e164.netlify.app/"><img src="https://img.shields.io/badge/Live_demo-086C88?style=flat-square" alt="Live demo" /></a>
+      <a href="https://github.com/alaa-dev20/projet-com"><img src="https://img.shields.io/badge/Source_code-344A68?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Source code" /></a>
     </td>
   </tr>
 </table>
