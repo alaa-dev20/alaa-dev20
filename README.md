@@ -11,9 +11,10 @@
     <img src="./intro-typing.gif" width="780" alt="Hi, I'm Alaa El Faresse. I build full-stack web apps." />
   </picture>
   <p>
-    <a href="https://www.alaaelfaresse.tech/"><img src="https://img.shields.io/badge/Portfolio-196CF0?style=for-the-badge" alt="Portfolio" /></a>
-    <a href="https://www.alaaelfaresse.tech/CV.pdf"><img src="https://img.shields.io/badge/Download_CV-064CB5?style=for-the-badge" alt="Download CV" /></a>
+    <a href="https://www.alaaelfaresse.tech/"><img src="https://img.shields.io/badge/Portfolio-1358B7?style=for-the-badge" alt="Portfolio" /></a>
+    <a href="https://www.alaaelfaresse.tech/CV.pdf"><img src="https://img.shields.io/badge/Download_CV-245E99?style=for-the-badge" alt="Download CV" /></a>
     <a href="https://www.linkedin.com/in/alaa-el-faresse-99176237b/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+    <a href="https://www.alaaelfaresse.tech/#contact"><img src="https://img.shields.io/badge/Contact-205384?style=for-the-badge" alt="Contact" /></a>
   </p>
 </div>
 
