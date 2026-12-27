@@ -134,12 +134,14 @@ Git · GitHub · VS Code · Figma · XAMPP
 ### AI tools
 
 <p>
-  <img src="https://www.alaaelfaresse.tech/claude-color.svg" width="32" height="32" alt="Claude" title="Claude" />
-  <img src="https://www.alaaelfaresse.tech/codex-color.svg" width="32" height="32" alt="Codex" title="Codex" />
-  <img src="https://www.alaaelfaresse.tech/github-copilot.svg" width="32" height="32" alt="GitHub Copilot" title="GitHub Copilot" />
+  <img src="./assets/tools/claude-color.svg" width="32" height="32" alt="Claude" title="Claude" />
+  <img src="./assets/tools/codex-color.svg" width="32" height="32" alt="Codex" title="Codex" />
+  <img src="./assets/tools/github-copilot.svg" width="32" height="32" alt="GitHub Copilot" title="GitHub Copilot" />
 </p>
 
 Claude · Codex · GitHub Copilot
+
+[Icon licenses](./assets/tools/)
 
 </details>
 
