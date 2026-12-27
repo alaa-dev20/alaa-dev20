@@ -35,6 +35,13 @@ I’m a **Digital Development student at OFPPT · ISTA Roches Noires**, speciali
 <table>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://www.alaaelfaresse.tech/projects/skyhotel.html"><img src="./assets/projects/skyhotel-preview.jpg" width="100%" alt="SkyHotel reservation page with check-in and check-out fields" /></a><br />
+      <strong>SkyHotel</strong><br />
+      Hotel booking with date-based availability and reservation management.<br />
+      <sub>PHP · JavaScript · MySQL</sub><br />
+      <a href="https://www.alaaelfaresse.tech/projects/skyhotel.html"><img src="https://img.shields.io/badge/Project_details-1358B7?style=flat-square" alt="Project details" /></a> <a href="https://skyhotel.infinityfree.me/gestion_hotel/index.php?i=1"><img src="https://img.shields.io/badge/Live_demo-086C88?style=flat-square" alt="Live demo" /></a>
+    </td>
+    <td width="50%" valign="top">
       <a href="https://www.alaaelfaresse.tech/#project-weather-app"><img src="./assets/projects/weather-app-preview.jpg" width="100%" alt="Weather dashboard showing the forecast for Casablanca" /></a><br />
       <strong>Weather App</strong><br />
       City search, hourly forecasts and temperature charts.<br />
@@ -44,13 +51,6 @@ I’m a **Digital Development student at OFPPT · ISTA Roches Noires**, speciali
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://www.alaaelfaresse.tech/projects/skyhotel.html"><img src="./assets/projects/skyhotel-preview.jpg" width="100%" alt="SkyHotel reservation page with check-in and check-out fields" /></a><br />
-      <strong>SkyHotel</strong><br />
-      Hotel booking with date-based availability and reservation management.<br />
-      <sub>PHP · JavaScript · MySQL</sub><br />
-      <a href="https://www.alaaelfaresse.tech/projects/skyhotel.html"><img src="https://img.shields.io/badge/Project_details-1358B7?style=flat-square" alt="Project details" /></a> <a href="https://skyhotel.infinityfree.me/gestion_hotel/index.php?i=1"><img src="https://img.shields.io/badge/Live_demo-086C88?style=flat-square" alt="Live demo" /></a>
-    </td>
-    <td width="50%" valign="top">
       <a href="https://www.alaaelfaresse.tech/#project-nutrisport"><img src="./assets/projects/nutrisport-preview.jpg" width="100%" alt="NutriSport home page with a link to browse products" /></a><br />
       <strong>NutriSport</strong><br />
       Sports nutrition storefront with a product catalogue and shopping cart.<br />
@@ -58,10 +58,15 @@ I’m a **Digital Development student at OFPPT · ISTA Roches Noires**, speciali
       <a href="https://www.alaaelfaresse.tech/#project-nutrisport"><img src="https://img.shields.io/badge/Project_details-1358B7?style=flat-square" alt="Project details" /></a> <a href="https://silver-rabanadas-32e164.netlify.app/"><img src="https://img.shields.io/badge/Live_demo-086C88?style=flat-square" alt="Live demo" /></a>
       <a href="https://github.com/alaa-dev20/projet-com"><img src="https://img.shields.io/badge/Source_code-344A68?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Source code" /></a>
     </td>
+    <td width="50%" valign="top">
+      <a href="https://www.alaaelfaresse.tech/#project-todo-list"><img src="./assets/projects/todo-list-preview.jpg" width="100%" alt="Todo List showing the add-task field and example tasks" /></a><br />
+      <strong>Todo List</strong><br />
+      Small task manager for adding, completing and removing tasks.<br />
+      <sub>HTML · CSS · JavaScript</sub><br />
+      <a href="https://www.alaaelfaresse.tech/#project-todo-list"><img src="https://img.shields.io/badge/Project_details-1358B7?style=flat-square" alt="Project details" /></a> <a href="https://github.com/alaa-dev20/todo-list-js"><img src="https://img.shields.io/badge/Source_code-086C88?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Source code" /></a>
+    </td>
   </tr>
 </table>
-
-**Todo List** · <a href="https://www.alaaelfaresse.tech/#project-todo-list"><img src="https://img.shields.io/badge/View_project-1765D5?style=flat-square" height="22" alt="View project" /></a> <a href="https://github.com/alaa-dev20/todo-list-js"><img src="https://img.shields.io/badge/Source_code-344A68?style=flat-square&amp;logo=github&amp;logoColor=white" height="22" alt="Source code" /></a>
 
 [All projects](https://www.alaaelfaresse.tech/#projects)
 
