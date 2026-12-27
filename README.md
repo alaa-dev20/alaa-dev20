@@ -145,7 +145,12 @@ Claude · Codex · GitHub Copilot
 
 </details>
 
-[View my certificates](https://www.alaaelfaresse.tech/#certificates)
+## Education & certificates
+
+**Bac+2 in Digital Development, full-stack track** · OFPPT · ISTA Roches Noires · Expected July 2027
+
+[See certificates on my portfolio](https://www.alaaelfaresse.tech/#certificates)
+
 
 ## Contribution activity
 
