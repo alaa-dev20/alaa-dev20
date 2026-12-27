@@ -35,10 +35,11 @@ I’m a **Digital Development student at OFPPT · ISTA Roches Noires**, speciali
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://www.alaaelfaresse.tech/#project-weather-app"><img src="https://www.alaaelfaresse.tech/weather-app-preview.jpg" width="100%" alt="Weather App screenshot" /></a><br />
+      <a href="https://www.alaaelfaresse.tech/#project-weather-app"><img src="./assets/projects/weather-app-preview.jpg" width="100%" alt="Weather dashboard showing the forecast for Casablanca" /></a><br />
       <strong>Weather App</strong><br />
+      City search, hourly forecasts and temperature charts.<br />
       <sub>React · Material UI · Open-Meteo</sub><br />
-      <a href="https://www.alaaelfaresse.tech/#project-weather-app"><img src="https://img.shields.io/badge/View_project-1765D5?style=flat-square" height="22" alt="View project" /></a> <a href="https://github.com/alaa-dev20/weather"><img src="https://img.shields.io/badge/Source_code-344A68?style=flat-square&amp;logo=github&amp;logoColor=white" height="22" alt="Source code" /></a>
+      <a href="https://www.alaaelfaresse.tech/#project-weather-app"><img src="https://img.shields.io/badge/Project_details-1358B7?style=flat-square" alt="Project details" /></a> <a href="https://github.com/alaa-dev20/weather"><img src="https://img.shields.io/badge/Source_code-086C88?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Source code" /></a>
     </td>
   </tr>
   <tr>
