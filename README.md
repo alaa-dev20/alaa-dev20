@@ -72,6 +72,8 @@ I’m a **Digital Development student at OFPPT · ISTA Roches Noires**, speciali
 
 ## Tech stack
 
+**Frontend** · React, JavaScript, Redux Toolkit, Material UI and Bootstrap
+
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./tools-static.png" />
   <img src="./tools-marquee.gif" width="900" alt="Scrolling carousel of my development tools and technology logos" />
