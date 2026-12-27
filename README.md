@@ -17,12 +17,9 @@
   </p>
 </div>
 
-## About me
+I’m a **Digital Development student at OFPPT · ISTA Roches Noires**, specializing in full-stack web development. I build web apps with React, PHP and Laravel, and use Python for data analysis.
 
-I'm **Alaa El Faresse**, a second-year Digital Development student specializing in full-stack web development at **OFPPT · ISTA Roches Noires** in Casablanca, Morocco. I build web applications with React, PHP, Laravel and MySQL, and explore data analysis with Python.
-
-I'm looking for a **one-month final-year internship starting on January 25, 2027**. My Bac+2 graduation is expected in July 2027.
-
+**Available for a one-month final-year internship from January 25, 2027.**
 
 ## Selected projects
 
